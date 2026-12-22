@@ -1,0 +1,154 @@
+HUMAN-ORIGINATED SOFTWARE LICENCE (HOSL), VERSION 1.0
+
+Copyright (c) [YEAR] [COPYRIGHT HOLDER]
+
+1. DEFINITIONS
+
+In this Licence, the following terms have these meanings.
+
+1.1 "Licence" means the terms of this Human-Originated Software Licence,
+    Version 1.0.
+
+1.2 "Copyright Holder" means the person or organisation named in the
+    copyright notice.
+
+1.3 "Human" means a living natural person.
+
+1.4 "You" means a Human exercising rights under this Licence, whether
+    for themselves or on behalf of an organisation.
+
+1.5 "Software" means the work made available under this Licence,
+    including its code, documentation, configuration, assets and any
+    accompanying files.
+
+1.6 "Conventional Tool" means software that carries out a Human's
+    instructions according to fixed rules, such as an editor, compiler,
+    linter, formatter, version control system or rule-based refactoring
+    tool.
+
+1.7 "Modification" means any change to, addition to, removal from,
+    translation of or derivative work based on the Software.
+
+1.8 "Contribution" means any Modification or other material
+    intentionally submitted for inclusion in the Software.
+
+1.9 "Contributor" means a Human whose Contribution has been accepted
+    into the Software.
+
+1.10 "Distribute" means to make a copy of the Software, in whole or in
+     part, available to another person by any means.
+
+2. GRANT OF PERMISSION
+
+Subject to the conditions below, permission is hereby granted, free of
+charge, to any Human obtaining a copy of the Software, to deal in the
+Software without restriction, including the rights to use, copy, modify,
+merge, publish, distribute, sublicense and sell copies of the Software,
+and to permit Humans to whom the Software is furnished to do so.
+
+The permission is worldwide, royalty-free and non-exclusive. It covers
+the Software as source code and in compiled form, and applies to
+private, educational, non-profit and commercial purposes.
+
+3. HUMAN-ONLY CONDITIONS
+
+3.1 Human modification. Every Modification must be authored by a Human.
+    Conventional Tools may assist.
+
+3.2 Human contributions. Every Contribution must be authored by a Human.
+
+3.3 Responsibility. The Human who makes a Modification must understand
+    it, direct any Conventional Tool used to prepare it, and take
+    responsibility for the result.
+
+4. WHAT REMAINS ALLOWED
+
+4.1 Humans may use Conventional Tools.
+
+4.2 Running the Software on computers, servers or automated pipelines is
+    allowed, provided all Modifications are authored by Humans.
+
+4.3 You may keep private Modifications without publishing them. The
+    conditions in section 3 still apply.
+
+4.4 You may combine the Software with separate works under other
+    licences. This Licence continues to apply to the Software and to
+    Modifications of it.
+
+5. CONTRIBUTOR CERTIFICATION
+
+By submitting a Contribution, the Contributor certifies that:
+
+(1) they are a Human;
+(2) they authored the Contribution themselves;
+(3) they have the right to submit it; and
+(4) they license it under this Licence.
+
+Maintainers may ask for a signed statement or commit sign-off confirming
+these points, and may refuse or remove any Contribution.
+
+6. REDISTRIBUTION
+
+6.1 The copyright notice and this entire Licence must be included in all
+    copies or substantial portions of the Software.
+
+6.2 Modifications and derivative works that include a substantial
+    portion of the Software must carry the conditions in sections 3 to 5
+    for that portion and for changes to it.
+
+6.3 Modified versions must state that they have been changed.
+
+6.4 Existing copyright, patent, trademark and attribution notices must
+    be kept.
+
+6.5 Compiled or packaged copies must include this Licence or a clear
+    statement of where to read it.
+
+6.6 You may offer support or warranty for a fee, but only in your own
+    name and at your own risk, not on behalf of any Contributor.
+
+7. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+8. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+9. NAMES AND TRADEMARKS
+
+This Licence grants no right to use the names, logos or trademarks of
+the Copyright Holder or Contributors, except to state accurately where
+the Software came from. You may not suggest that they endorse your
+version.
+
+10. GENERAL PROVISIONS
+
+10.1 If any part of this Licence cannot be enforced, the remaining parts
+     stay in effect.
+
+10.2 A failure to enforce a condition does not waive it.
+
+10.3 This Licence is the whole agreement about the permissions it
+     grants, unless a separate written agreement says otherwise.
+
+10.4 A later version of this Licence applies to the Software only if the
+     Copyright Holder says so.
+
+11. TERMINATION
+
+11.1 Rights under this Licence end automatically if you breach it.
+
+11.2 They are restored if you remove the offending material and stop the
+     breach within 30 days of becoming aware of it. A repeat breach may
+     end them permanently.
+
+11.3 Recipients who received copies from you keep their rights as long
+     as they comply.
+
+11.4 Sections 7, 8, 10 and 11 continue to apply after your rights end.
